@@ -1541,9 +1541,229 @@ button {
   box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
 }
 
+select.form-input-glass {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 42px;
+}
+
 textarea.form-input-glass {
   min-height: 120px;
   resize: vertical;
+}
+
+.form-status-banner {
+  display: none;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.form-status-banner.success {
+  display: block;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #065f46;
+}
+
+.form-status-banner.error {
+  display: block;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #991b1b;
+}
+
+/* Productized / Retainer Engagement Strip */
+.packages-strip {
+  margin-top: 28px;
+}
+
+.packages-strip-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.packages-strip-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.packages-strip-note {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-indigo);
+  background: rgba(79, 70, 229, 0.08);
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.package-card {
+  padding: 24px 20px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  transition: var(--transition-smooth);
+}
+
+.package-card:hover {
+  transform: translateY(-4px);
+}
+
+.package-price-pill {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-indigo);
+  background: rgba(79, 70, 229, 0.09);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 10px;
+}
+
+.package-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.package-desc {
+  font-size: 0.825rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.package-select-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 9px 14px;
+  border-radius: var(--radius-full);
+  background: rgba(15, 23, 42, 0.05);
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.package-select-btn:hover {
+  background: var(--accent-dark);
+  color: #ffffff;
+}
+
+/* Project Outcome Pill & Bespoke Mockup Preview */
+.project-outcome-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(16, 185, 129, 0.09);
+  border: 1px solid rgba(16, 185, 129, 0.22);
+  color: #047857;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 14px;
+  width: fit-content;
+}
+
+.mockup-stage {
+  width: 100%;
+  height: 100%;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.mockup-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.mockup-brand-badge {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.mockup-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: auto;
+}
+
+.mockup-kpi-tile {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.mockup-kpi-val {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.mockup-kpi-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  opacity: 0.82;
+  margin-top: 3px;
+}
+
+@media (max-width: 1080px) {
+  .packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ==========================================================================
@@ -2083,6 +2303,65 @@ textarea.form-input-glass {
           </div>
 
         </div>
+
+        <!-- Productized White-Label, Retainer & Automation Options -->
+        <div class="packages-strip reveal">
+          <div class="packages-strip-header">
+            <h3 class="packages-strip-title">White-Label, Retainer &amp; Fixed-Scope Engagements</h3>
+            <span class="packages-strip-note">Click any package to pre-fill your inquiry</span>
+          </div>
+
+          <div class="packages-grid">
+            <div class="glass-panel package-card">
+              <div>
+                <span class="package-price-pill">$1,500 – $3,000</span>
+                <h4 class="package-title">White-Label Agency Builds</h4>
+                <p class="package-desc">Pixel-perfect Figma-to-WordPress builds delivered under your agency brand with clean PHP, ACF/Gutenberg, and zero bloat.</p>
+              </div>
+              <button type="button" class="package-select-btn" onclick="selectServicePackage('White-Label Agency Build ($1,500–$3,000)')">
+                <span>Inquire for Agency</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+
+            <div class="glass-panel package-card">
+              <div>
+                <span class="package-price-pill">$450 Fixed</span>
+                <h4 class="package-title">Speed &amp; Security Hardening</h4>
+                <p class="package-desc">Core Web Vitals boost (90+ mobile), Redis/cache tuning, OWASP &amp; XML-RPC lockdown, and DMARC/SPF/DKIM setup.</p>
+              </div>
+              <button type="button" class="package-select-btn" onclick="selectServicePackage('Speed & Security Hardening ($450)')">
+                <span>Book Audit &amp; Fix</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+
+            <div class="glass-panel package-card">
+              <div>
+                <span class="package-price-pill">$350 / month</span>
+                <h4 class="package-title">Monthly Care Retainers</h4>
+                <p class="package-desc">Priority WordPress updates, 24/7 uptime monitoring, automated off-site backups, security patches, and monthly dev hours.</p>
+              </div>
+              <button type="button" class="package-select-btn" onclick="selectServicePackage('Monthly Care Retainer ($350/mo)')">
+                <span>Start Retainer</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+
+            <div class="glass-panel package-card">
+              <div>
+                <span class="package-price-pill">KES 150k+</span>
+                <h4 class="package-title">Custom Business Automation &amp; Dashboards</h4>
+                <p class="package-desc">Automated reporting pipelines, executive KPI dashboards, and custom web workflows eliminating manual spreadsheets.</p>
+              </div>
+              <button type="button" class="package-select-btn" onclick="selectServicePackage('Custom Business Automation / Dashboards (KES 150k+)')">
+                <span>Scope Automation</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -2257,10 +2536,10 @@ textarea.form-input-glass {
         </div>
 
         <div class="projects-filter-bar reveal">
-          <button type="button" class="filter-pill active" data-filter="all">All Projects (8)</button>
+          <button type="button" class="filter-pill active" data-filter="all">All Projects (11)</button>
           <button type="button" class="filter-pill" data-filter="media">National Media &amp; Broadcast (4)</button>
-          <button type="button" class="filter-pill" data-filter="corporate">Corporate &amp; Advisory (2)</button>
-          <button type="button" class="filter-pill" data-filter="fullstack">Full-Stack &amp; AgriTech (2)</button>
+          <button type="button" class="filter-pill" data-filter="corporate">Corporate, E-Commerce &amp; Advisory (4)</button>
+          <button type="button" class="filter-pill" data-filter="fullstack">Business Systems, Dashboards &amp; AgriTech (3)</button>
         </div>
 
         <div class="projects-grid" id="projects-grid">
@@ -2495,7 +2774,7 @@ textarea.form-input-glass {
               </div>
               <h2 class="contact-card-title">Have a project in mind? Let's discuss building it.</h2>
               <p class="contact-card-subtitle">
-                Available for Senior Web &amp; WordPress Developer roles, enterprise theme engineering contracts, and high-concurrency platform migrations.
+                Available for <strong>White-Label Agency Builds ($1,500–$3,000)</strong>, <strong>Speed &amp; Security Hardening ($450)</strong>, <strong>Monthly Care Retainers ($350/mo)</strong>, <strong>Custom Business Automation &amp; Dashboards (KES 150k+)</strong>, as well as Senior Web &amp; WordPress Developer roles and enterprise migrations.
               </p>
             </div>
 
@@ -2541,24 +2820,42 @@ textarea.form-input-glass {
           </div>
 
           <div>
-            <form class="contact-form" id="portfolio-contact-form">
+            <form class="contact-form" id="portfolio-contact-form" action="https://formsubmit.co/omiliakelvin1@gmail.com" method="POST">
+              <!-- Spam Honeypot (invisible to humans) -->
+              <input type="text" name="_honey" id="sender-honey" style="display:none" tabindex="-1" autocomplete="off">
+
               <div class="form-group-glass">
                 <label class="form-label-glass" for="sender-name">Your Full Name</label>
-                <input type="text" id="sender-name" class="form-input-glass" placeholder="e.g. Sarah Jenkins" required>
+                <input type="text" id="sender-name" name="name" class="form-input-glass" placeholder="e.g. Sarah Jenkins" required>
               </div>
 
               <div class="form-group-glass">
                 <label class="form-label-glass" for="sender-email">Work Email</label>
-                <input type="email" id="sender-email" class="form-input-glass" placeholder="s.jenkins@company.com" required>
+                <input type="email" id="sender-email" name="email" class="form-input-glass" placeholder="s.jenkins@company.com" required>
+              </div>
+
+              <div class="form-group-glass">
+                <label class="form-label-glass" for="sender-service">Engagement / Service Option</label>
+                <select id="sender-service" name="service" class="form-input-glass" required>
+                  <option value="White-Label Agency Build ($1,500–$3,000)">White-Label Agency Build ($1,500–$3,000)</option>
+                  <option value="Speed & Security Hardening ($450)">Speed &amp; Security Hardening ($450)</option>
+                  <option value="Monthly Care Retainer ($350/mo)">Monthly Care Retainer ($350/mo)</option>
+                  <option value="Custom Business Automation / Dashboards (KES 150k+)">Custom Business Automation / Dashboards (KES 150k+)</option>
+                  <option value="Senior Web & WordPress Developer Role / Contract">Senior Web &amp; WordPress Developer Role / Contract</option>
+                  <option value="Enterprise Theme Engineering / Migration">Enterprise Theme Engineering / Migration</option>
+                  <option value="General Inquiry">Other / General Inquiry</option>
+                </select>
               </div>
 
               <div class="form-group-glass">
                 <label class="form-label-glass" for="sender-message">Project Scope / Message</label>
-                <textarea id="sender-message" class="form-input-glass" placeholder="Tell me about your WordPress requirements, timeline, or open role..." required></textarea>
+                <textarea id="sender-message" name="message" class="form-input-glass" placeholder="Share your timeline, Figma/site URL, or automation goals..." required></textarea>
               </div>
 
-              <button type="submit" class="btn-pill-dark" style="justify-content: center; padding: 14px 28px; width: 100%; font-size: 0.95rem;">
-                <span>Send Message Directly</span>
+              <div id="form-status" class="form-status-banner" role="status" aria-live="polite"></div>
+
+              <button type="submit" id="contact-submit-btn" class="btn-pill-dark" style="justify-content: center; padding: 14px 28px; width: 100%; font-size: 0.95rem;">
+                <span id="contact-submit-label">Send Message Directly</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                   <line x1="22" y1="2" x2="11" y2="13"></line>
                   <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
@@ -2686,35 +2983,121 @@ const PORTFOLIO_DATA = {
       categoryLabel: "Corporate & Financial Advisory",
       featured: true,
       client: "Clyde & Associates LLP (ICPAK Licensed)",
+      outcome: "Outcome: Sub-1.2s load speed • Hardened OWASP/XML-RPC security",
       tagline: "Optimized, security-hardened custom WordPress platform for an ICPAK-licensed audit & advisory firm.",
-      description: "Designed and developed an optimized custom WordPress platform for an ICPAK-licensed audit and advisory firm. Implemented strict layout constraints matching client-facing design parameters and secured administrative endpoints against vulnerabilities.",
+      description: "Designed and developed an optimized custom WordPress platform for an ICPAK-licensed audit and advisory firm. Implemented strict layout constraints matching client-facing design parameters, fast mobile navigation, and secured administrative endpoints against vulnerabilities.",
       demoUrl: "https://clyde-associates.com",
       displayUrl: "clyde-associates.com",
       screenshotUrl: "assets/screenshots/clyde_associates.png",
-      tags: ["Custom WordPress Theme", "PHP", "Financial Advisory", "Endpoint Hardening", "OWASP Compliance"],
+      tags: ["Custom WordPress Theme", "Speed Optimization", "Financial Advisory", "Endpoint Hardening", "OWASP Compliance"],
       highlights: [
-        "Bespoke custom WordPress theme engineered with strict layout constraints matching client brand standards.",
+        "Delivered sub-1.2s page loads and responsive mobile UX matching strict corporate brand standards.",
         "Hardened administrative endpoints, XML-RPC, and login pathways to safeguard confidential client advisory data.",
         "Configured automated backup snapshots, cPanel/Webuzo server tuning, and SSL/TLS cipher suites."
       ]
     },
     {
       id: "dial-a-virtual-assistant",
-      title: "Dial-A-Virtual-Assistant",
+      title: "Dial-A-Virtual-Assistant (DAVA)",
       category: "corporate",
-      categoryLabel: "Interactive Services & E-Commerce",
+      categoryLabel: "Interactive Services & Automation",
       featured: true,
-      client: "Dial-A-Virtual-Assistant",
-      tagline: "Interactive service platform featuring automated booking routing and live customer support.",
-      description: "Built a highly interactive service platform incorporating real-time operational plugins, customer support integrations (Tidio), automated appointment booking routing, and conversion-optimized lead capture funnels.",
+      client: "Dial-A-Virtual-Assistant (DAVA)",
+      outcome: "Outcome: Automated booking routing • Live Tidio lead capture",
+      tagline: "Conversion-focused service platform with automated appointment routing and live customer intake.",
+      description: "Built a highly interactive service platform incorporating real-time operational plugins, customer support integrations (Tidio), automated appointment booking routing, and mobile-first lead capture funnels.",
       demoUrl: "https://dial-a-virtualassistant.com",
       displayUrl: "dial-a-virtualassistant.com",
       screenshotUrl: "assets/screenshots/dial_a_virtual_assistant.png",
-      tags: ["WordPress", "Custom Plugin Architecture", "Tidio Chat", "Booking Automation", "Lead Conversion"],
+      tags: ["WordPress", "Booking Automation", "Tidio Chat", "Mobile UX", "Lead Conversion"],
       highlights: [
-        "Integrated real-time operational plugins and automated booking routing with calendar synchronization.",
-        "Configured seamless Tidio customer support integrations to accelerate client intake and engagement.",
-        "Designed high-converting service package cards with intuitive interactive navigation."
+        "Automated client booking routing with calendar synchronization, cutting manual intake back-and-forth.",
+        "Configured seamless Tidio live customer support to convert mobile and desktop visitors in real time.",
+        "Designed high-converting service package cards with intuitive mobile-first navigation."
+      ]
+    },
+    {
+      id: "ultimate-xpress",
+      title: "Ultimate Xpress",
+      category: "corporate",
+      categoryLabel: "Logistics & Express Delivery",
+      featured: true,
+      client: "Ultimate Xpress",
+      outcome: "Outcome: 95+ Mobile Speed • Streamlined Quote & Dispatch UX",
+      tagline: "Fast, mobile-first logistics & courier web platform engineered for rapid shipment inquiries and dispatch workflows.",
+      description: "Architected a high-speed, conversion-driven WordPress web platform for Ultimate Xpress. Focused on mobile usability for on-the-go senders, instant quote/pickup request workflows, and lightweight front-end performance across mobile networks.",
+      demoUrl: "#contact",
+      displayUrl: "ultimatexpress.co.ke",
+      screenshotUrl: "",
+      previewTheme: "linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #0284c7 100%)",
+      previewBadge: "ULTIMATE XPRESS • LOGISTICS",
+      previewHeadline: "Fast Mobile Courier Booking & Shipment Workflow",
+      previewKpis: [
+        { val: "< 1.1s", lbl: "Mobile LCP" },
+        { val: "1-Tap", lbl: "Quote Intake" },
+        { val: "99.9%", lbl: "Uptime Tuned" }
+      ],
+      tags: ["WordPress Engineering", "Mobile UX", "Speed Optimization", "Quote Workflow", "Core Web Vitals"],
+      highlights: [
+        "Streamlined multi-step pickup and quote requests into a frictionless mobile-first intake flow.",
+        "Optimized asset delivery, lazy loading, and caching to achieve sub-1.1s mobile LCP on 4G connections.",
+        "Structured clear service tiers and automated inquiry notifications directly to the dispatch team."
+      ]
+    },
+    {
+      id: "jojo-scrubs",
+      title: "JoJo Scrubs",
+      category: "corporate",
+      categoryLabel: "E-Commerce & Medical Apparel",
+      featured: true,
+      client: "JoJo Scrubs",
+      outcome: "Outcome: Fast Mobile Checkout • Conversion-Optimized Catalog UX",
+      tagline: "High-speed WooCommerce apparel storefront crafted for effortless mobile browsing, sizing, and checkout.",
+      description: "Engineered a sleek, mobile-optimized e-commerce storefront for JoJo Scrubs. Built intuitive size/color attribute filtering, compressed product galleries for instant mobile browsing, and a friction-free checkout flow tailored for busy healthcare professionals.",
+      demoUrl: "#contact",
+      displayUrl: "jojoscrubs.com",
+      screenshotUrl: "",
+      previewTheme: "linear-gradient(135deg, #0f766e 0%, #0d9488 55%, #0284c7 100%)",
+      previewBadge: "JOJO SCRUBS • E-COMMERCE",
+      previewHeadline: "Mobile-First Medical Apparel Storefront & Fast Checkout",
+      previewKpis: [
+        { val: "96/100", lbl: "Mobile UX" },
+        { val: "2-Step", lbl: "Fast Checkout" },
+        { val: "WebP", lbl: "Optimized Media" }
+      ],
+      tags: ["WooCommerce", "Mobile E-Commerce UX", "Speed Optimization", "Product Filtering", "Conversion Design"],
+      highlights: [
+        "Redesigned mobile catalog navigation and variant selection (size & color swatches) for thumb-friendly shopping.",
+        "Compressed product photography to WebP and tuned WooCommerce queries for snappy page transitions.",
+        "Simplified cart-to-checkout steps to reduce mobile abandonment and boost completed orders."
+      ]
+    },
+    {
+      id: "automated-business-dashboards",
+      title: "Automated Business Dashboards & Reporting Systems",
+      category: "fullstack",
+      categoryLabel: "Workflow Automation & BI",
+      featured: true,
+      client: "SMEs, Agencies & Operations Teams",
+      outcome: "Outcome: 80% Less Manual Reporting • Real-Time KPI Sync",
+      tagline: "Custom executive dashboards and automated reporting pipelines replacing manual spreadsheets with live metrics.",
+      description: "Designed and deployed custom business automation and reporting systems using Python (Pandas), React, Node.js, and REST APIs. Consolidates sales, web leads, inventory, and operations data into real-time executive dashboards with scheduled PDF/email summaries.",
+      demoUrl: "#contact",
+      displayUrl: "analytics.business-automation",
+      screenshotUrl: "",
+      previewTheme: "linear-gradient(135deg, #1e1b4b 0%, #4338ca 55%, #7c3aed 100%)",
+      previewBadge: "BUSINESS AUTOMATION & BI",
+      previewHeadline: "Real-Time Executive KPI Dashboards & Auto-Reporting",
+      previewKpis: [
+        { val: "-80%", lbl: "Manual Ops" },
+        { val: "Live", lbl: "KPI Sync" },
+        { val: "Auto", lbl: "Scheduled Reports" }
+      ],
+      tags: ["Python & Pandas", "React Dashboards", "Workflow Automation", "API Integrations", "KES 150k+ Builds"],
+      highlights: [
+        "Eliminated hours of weekly spreadsheet consolidation via automated Python ETL pipelines and database syncs.",
+        "Built role-based executive web dashboards displaying live revenue, lead conversion, and operational bottlenecks.",
+        "Configured automated daily/weekly email and WhatsApp/Slack KPI digests for leadership teams."
       ]
     },
     {
@@ -2798,6 +3181,41 @@ function initProjects() {
           .join("");
 
         const displayDomain = project.displayUrl || project.demoUrl.replace(/^https?:\/\//, "");
+        const isExternal = project.demoUrl && project.demoUrl.startsWith("http");
+        const ctaLabel = isExternal ? "Visit Live Site" : "Request Demo / Build";
+        const linkAttrs = isExternal ? `target="_blank" rel="noopener noreferrer"` : "";
+
+        const previewMarkup = project.screenshotUrl
+          ? `<img 
+                src="${project.screenshotUrl}" 
+                alt="${escapeHTML(project.title)} Live Screenshot" 
+                class="project-screenshot-img" 
+                loading="lazy" 
+              />`
+          : `<div class="mockup-stage" style="background: ${project.previewTheme || 'linear-gradient(135deg, #0f172a, #4f46e5)'};">
+                <div class="mockup-top-row">
+                  <span class="mockup-brand-badge">${escapeHTML(project.previewBadge || project.categoryLabel)}</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.68rem; opacity: 0.85;">PRODUCTION SYSTEM</span>
+                </div>
+                <div style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; line-height: 1.3; max-width: 90%; margin: 12px 0;">
+                  ${escapeHTML(project.previewHeadline || project.title)}
+                </div>
+                <div class="mockup-kpi-row">
+                  ${(project.previewKpis || []).map(k => `
+                    <div class="mockup-kpi-tile">
+                      <div class="mockup-kpi-val">${escapeHTML(k.val)}</div>
+                      <div class="mockup-kpi-lbl">${escapeHTML(k.lbl)}</div>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>`;
+
+        const outcomeMarkup = project.outcome
+          ? `<div class="project-outcome-pill">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>${escapeHTML(project.outcome)}</span>
+              </div>`
+          : "";
 
         return `
           <article class="project-card reveal" data-id="${project.id}">
@@ -2818,16 +3236,11 @@ function initProjects() {
             </div>
 
             <div class="project-screenshot-container">
-              <img 
-                src="${project.screenshotUrl}" 
-                alt="${escapeHTML(project.title)} Live Screenshot" 
-                class="project-screenshot-img" 
-                loading="lazy" 
-              />
+              ${previewMarkup}
               
-              <a href="${project.demoUrl}" target="_blank" rel="noopener noreferrer" class="project-screenshot-overlay" title="Open ${escapeHTML(project.title)} in new tab">
+              <a href="${project.demoUrl}" ${linkAttrs} class="project-screenshot-overlay" title="${escapeHTML(ctaLabel)}">
                 <span class="overlay-visit-btn">
-                  <span>Visit Live Site</span>
+                  <span>${escapeHTML(ctaLabel)}</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                     <line x1="7" y1="17" x2="17" y2="7"></line>
                     <polyline points="7 7 17 7 17 17"></polyline>
@@ -2839,6 +3252,7 @@ function initProjects() {
             <div class="project-card-body">
               <div class="project-client-badge">${escapeHTML(project.client || "Enterprise")}</div>
               <h3 class="project-title">${escapeHTML(project.title)}</h3>
+              ${outcomeMarkup}
               <p class="project-tagline">${escapeHTML(project.tagline)}</p>
               
               <div class="project-tags">
@@ -2846,8 +3260,8 @@ function initProjects() {
               </div>
 
               <div class="project-card-footer">
-                <a href="${project.demoUrl}" target="_blank" rel="noopener noreferrer" class="btn-visit-live" title="Visit Live Website">
-                  <span>Visit Live Site</span>
+                <a href="${project.demoUrl}" ${linkAttrs} class="btn-visit-live" title="${escapeHTML(ctaLabel)}">
+                  <span>${escapeHTML(ctaLabel)}</span>
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                     <line x1="7" y1="17" x2="17" y2="7"></line>
                     <polyline points="7 7 17 7 17 17"></polyline>
@@ -2923,7 +3337,26 @@ window.openProjectModal = function (projectId) {
         </span>
         <span style="color: var(--accent-indigo); font-weight: 700;">Live Production Platform</span>
       </div>
-      <img src="${project.screenshotUrl}" alt="${escapeHTML(project.title)} Preview" style="width: 100%; aspect-ratio: 16/9.5; object-fit: cover; object-position: top center;" />
+      ${project.screenshotUrl
+        ? `<img src="${project.screenshotUrl}" alt="${escapeHTML(project.title)} Preview" style="width: 100%; aspect-ratio: 16/9.5; object-fit: cover; object-position: top center;" />`
+        : `<div class="mockup-stage" style="min-height: 220px; background: ${project.previewTheme || 'linear-gradient(135deg, #0f172a, #4f46e5)'};">
+             <div class="mockup-top-row">
+               <span class="mockup-brand-badge">${escapeHTML(project.previewBadge || project.categoryLabel)}</span>
+               <span style="font-family: var(--font-mono); font-size: 0.7rem; opacity: 0.85;">CLIENT CASE STUDY</span>
+             </div>
+             <div style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 800; margin: 16px 0;">
+               ${escapeHTML(project.previewHeadline || project.title)}
+             </div>
+             <div class="mockup-kpi-row">
+               ${(project.previewKpis || []).map(k => `
+                 <div class="mockup-kpi-tile">
+                   <div class="mockup-kpi-val">${escapeHTML(k.val)}</div>
+                   <div class="mockup-kpi-lbl">${escapeHTML(k.lbl)}</div>
+                 </div>
+               `).join("")}
+             </div>
+           </div>`
+      }
     </div>
 
     <h3 class="modal-section-heading">Architectural Overview</h3>
@@ -2975,27 +3408,102 @@ window.addEventListener("keydown", e => {
   if (e.key === "Escape") closeProjectModal();
 });
 
+window.selectServicePackage = function (packageValue) {
+  const selectEl = document.getElementById("sender-service");
+  const contactSection = document.getElementById("contact");
+  const nameInput = document.getElementById("sender-name");
+  if (selectEl) {
+    selectEl.value = packageValue;
+  }
+  if (contactSection) {
+    contactSection.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  setTimeout(() => {
+    if (nameInput) nameInput.focus();
+  }, 450);
+  showToast(`Selected: ${packageValue}`);
+};
+
 function initContactForm() {
   const form = document.getElementById("portfolio-contact-form");
   if (!form) return;
 
-  form.addEventListener("submit", e => {
+  form.addEventListener("submit", async e => {
     e.preventDefault();
+
+    const honey = document.getElementById("sender-honey");
+    if (honey && honey.value.trim() !== "") return;
+
     const name = document.getElementById("sender-name").value.trim();
     const email = document.getElementById("sender-email").value.trim();
+    const serviceEl = document.getElementById("sender-service");
+    const service = serviceEl ? serviceEl.value : "General Inquiry";
     const message = document.getElementById("sender-message").value.trim();
+    const statusBox = document.getElementById("form-status");
+    const submitBtn = document.getElementById("contact-submit-btn");
+    const submitLabel = document.getElementById("contact-submit-label");
 
     if (!name || !email || !message) {
-      showToast("Please fill in all fields.");
+      showToast("Please fill in all required fields.");
       return;
     }
 
-    const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
-    window.location.href = `mailto:omiliakelvin1@gmail.com?subject=${subject}&body=${body}`;
+    if (submitBtn) submitBtn.disabled = true;
+    if (submitLabel) submitLabel.textContent = "Sending to Kelvin...";
+    if (statusBox) {
+      statusBox.className = "form-status-banner";
+      statusBox.innerHTML = "";
+    }
 
-    showToast("Launching your email client...");
-    form.reset();
+    const subjectText = `[Portfolio Inquiry] ${service} — ${name}`;
+    const mailtoHref = `mailto:omiliakelvin1@gmail.com?subject=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\nEngagement: ${service}\n\nMessage:\n${message}`)}`;
+    const waHref = `https://wa.me/254700688401?text=${encodeURIComponent(`Hello Eng Kelvin, my name is ${name} (${email}). I'm interested in: ${service}.\n\n${message}`)}`;
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/omiliakelvin1@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json"
+        },
+        body: JSON.stringify({
+          name: name,
+          email: email,
+          service: service,
+          message: message,
+          _subject: subjectText,
+          _replyto: email,
+          _template: "table"
+        })
+      });
+
+      const data = await response.json().catch(() => ({}));
+      if (response.ok && (data.success === "true" || data.success === true || response.status === 200)) {
+        if (statusBox) {
+          statusBox.className = "form-status-banner success";
+          statusBox.innerHTML = `<strong>Message delivered!</strong> Your inquiry for <em>${escapeHTML(service)}</em> has been sent directly to <strong>omiliakelvin1@gmail.com</strong>. Expect a reply within 24 hours.`;
+        }
+        showToast("Message sent to omiliakelvin1@gmail.com!");
+        form.reset();
+      } else {
+        throw new Error(data.message || "Delivery service returned an unexpected response.");
+      }
+    } catch (err) {
+      if (statusBox) {
+        statusBox.className = "form-status-banner error";
+        statusBox.innerHTML = `
+          Direct web delivery was interrupted. Send your pre-filled inquiry instantly via:
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;">
+            <a href="${mailtoHref}" style="padding:6px 14px; border-radius:999px; background:#0f172a; color:#fff; font-weight:700; font-size:0.8rem;">Open Email Client &rarr;</a>
+            <a href="${waHref}" target="_blank" rel="noopener noreferrer" style="padding:6px 14px; border-radius:999px; background:#25d366; color:#fff; font-weight:700; font-size:0.8rem;">Send via WhatsApp &rarr;</a>
+          </div>
+        `;
+      }
+      showToast("Use the direct Email or WhatsApp button below to send.");
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+      if (submitLabel) submitLabel.textContent = "Send Message Directly";
+    }
   });
 }
 
